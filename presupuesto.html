@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presupuesto | LUMINA Studio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <header>
+    <nav class="nav">
+      <div class="logo">LUMINA Studio</div>
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="portafolio.html">Portfolio</a></li>
+        <li><a href="presupuesto.html" class="active">Presupuesto</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Solicitar presupuesto</h1>
+      <p>Rellena el formulario y te responderemos lo antes posible.</p>
+    </section>
+
+    <section class="form-wrap">
+     <form action="gracias.html" method="get">
+
+        
+        <div class="field">
+          <label for="nombre">Nombre *</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Tu nombre completo"
+            required
+            minlength="3"
+          >
+        </div>
+
+        <div class="field">
+          <label for="email">Email *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="nombre@correo.com"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="telefono">Teléfono *</label>
+          <input
+            type="tel"
+            id="telefono"
+            name="telefono"
+            placeholder="600 000 000"
+            required
+            pattern="[0-9\s]{9,}"
+          >
+          <small class="help">Solo números y espacios (mínimo 9 caracteres).</small>
+        </div>
+
+        <div class="field">
+          <label for="info">Solicite más información *</label>
+          <textarea
+            id="info"
+            name="info"
+            rows="5"
+            placeholder="Cuéntanos qué necesitas..."
+            required
+            minlength="10"
+          ></textarea>
+        </div>
+
+        <div class="field check">
+          <input type="checkbox" id="privacidad" name="privacidad" required>
+          <label for="privacidad">
+            Acepto la <a href="#" title="Política de privacidad">Política de privacidad</a> *
+          </label>
+        </div>
+
+        <button class="btn" type="submit">Enviar solicitud</button>
+
+        <p class="legal">
+          * Campos obligatorios. Este formulario es una simulación para un trabajo académico.
+        </p>
+
+      </form>
+    </section>
+  </main>
+
+  <footer>
+     <p>© 2026 LUMINA Studio</p>
+    <p>📍 Girona, Catalunya</p>
+    <p><a class="footer-link" href="aviso-legal.html">Aviso legal</a></p>
+
+<div class="social">
+  <a href="https://www.instagram.com" target="_blank" rel="noopener">
+    <img src="img/instagram.png" alt="Instagram">
+  </a>
+  <a href="https://www.facebook.com" target="_blank" rel="noopener">
+    <img src="img/facebook.png" alt="Facebook">
+  </a>
+  <a href="https://www.linkedin.com" target="_blank" rel="noopener">
+    <img src="img/linkedin.png" alt="LinkedIn">
+  </a>
+</div>
+
+  </footer>
+
+</body>
+</html>
